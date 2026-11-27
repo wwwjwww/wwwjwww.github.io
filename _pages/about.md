@@ -58,7 +58,7 @@ redirect_from:
 
 <section class="section-block" id="recognition">
   <div class="section-heading"><div><span class="section-kicker">Recognition</span><h2>Honors & awards</h2></div><span class="section-index">04</span></div>
-  <div class="award-list"><div><span>2026/27</span><strong>COMP RPg Research Performance Award</strong><small>Hong Kong Baptist University</small></div><div><span>2024</span><strong>PhD Scholarship</strong><small>Hong Kong Baptist University</small></div><div><span>2023</span><strong>Outstanding Research Assistant</strong><small>STiLLAB, PolyU</small></div></div>
+  <div class="award-list"><div><span>2026/27</span><strong>COMP RPg Research Performance Award</strong><small>Hong Kong Baptist University</small></div><div><span>2025/26</span><strong>Teaching Assistant Performance Awards</strong><small>COMP3047</small></div></div>
 </section>
 
 <section class="contact-panel" id="contact"><span class="section-kicker">Let’s connect</span><h2>Interested in reliable XR<br>and secure AI?</h2><p>I’m always happy to discuss research ideas, open-source collaboration, and new opportunities.</p><a class="button button--light" href="mailto:csjwwu@comp.hkbu.edu.hk">csjwwu@comp.hkbu.edu.hk <span aria-hidden="true">↗</span></a></section>
